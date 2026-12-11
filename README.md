@@ -1,8 +1,16 @@
 ![Ultraglass logo](hyperglass/images/ultraglass-light.svg)
 
+## Farewell from Ultraglass
+
+I wrote Ultraglass as a fork of Matt Love’s Hyperglass. With [Hyperglass 3.0.0](https://github.com/hyperglass-community/hyperglass/releases/tag/v3.0.0), that work is back in the community project. Thank you to everyone who shared router output, tested a fix on a live network, or told me where Ultraglass got it wrong.
+
+This repository is now an archive. For updates and support, use [community Hyperglass](https://github.com/hyperglass-community/hyperglass). Its [3.0.0 container image](https://github.com/hyperglass-community/hyperglass/pkgs/container/hyperglass) is `ghcr.io/hyperglass-community/hyperglass:3.0.0`. The instructions below describe the retired fork.
+
+Wilhelm Schonfeldt ([@WilhelmZA](https://github.com/WilhelmZA))
+
 Ultraglass is a network looking glass. It lets customers, peers and other engineers run BGP route, BGP community, BGP AS path, ping and traceroute queries from the routers you choose, through a web interface and a REST API, without touching the routers themselves. You decide which devices, commands, targets and result formats are public.
 
-Ultraglass is a maintained fork of [hyperglass](https://github.com/thatmattlove/hyperglass). The product, repository, documentation and container images use the Ultraglass name. The Python package, CLI, configuration paths, environment variables and service names keep `hyperglass` so existing deployments upgrade in place.
+Ultraglass was a fork of [hyperglass](https://github.com/thatmattlove/hyperglass). The product, repository, documentation and container images used the Ultraglass name. The Python package, CLI, configuration paths, environment variables and service names kept `hyperglass` so existing deployments could upgrade in place.
 
 ## Add a router in four commands
 
